@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>论文理解测试助手</title>
+  <link rel="stylesheet" href="/static/style.css?v=rounds-3">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/">📄 论文理解测试助手</a>
+    <nav>
+      <a href="#/" data-nav="papers">论文</a>
+      <a href="#/rounds" data-nav="rounds">四轮对比</a>
+      <a href="#/profile" data-nav="profile">长期表现</a>
+      <a href="#/stats" data-nav="stats">对比统计</a>
+      <a href="#/rubrics" data-nav="rubrics">评分标准</a>
+      <a href="#/settings" data-nav="settings">设置</a>
+      <a href="/api/export" download>导出记录</a>
+    </nav>
+  </header>
+  <main id="app"><div class="loading">加载中…</div></main>
+
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <button class="modal-close" aria-label="关闭">×</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+  <div id="toast" class="toast hidden"></div>
+  <script src="/static/app.js?v=rounds-3"></script>
+</body>
+</html>
